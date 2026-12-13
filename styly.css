@@ -1,0 +1,45 @@
+h1 {
+            color: rgb(231, 220, 220);
+            
+        }
+       h2   {
+            color: rgb(231, 220, 220);
+        }
+h3 {
+            color: rgb(214, 204, 204);
+            font-size: larger;
+        }
+table {
+            color: rgb(214, 204, 204);
+            width: fit-content;
+            margin: 10px 20px;
+            font-size: larger;
+        }
+a:link, a:visited  {
+            background-color: rgb(230, 50, 50);
+            color: rgb(255, 255, 255);
+            padding: 14px 25px;
+            text-align: center;
+            text-decoration: none;
+             display: inline-block;
+margin: 20px 0px;
+        }
+span {
+           background-color: rgb(233, 135, 15);
+            width: fit-content;
+        }
+        img {
+            margin: 20px 20px;
+        }
+        ul{
+color: rgb(214, 204, 204);
+            font-size: larger;
+            list-style-type: none;
+            display: flex;
+            gap: 20px;
+
+        }
+        ul li  {
+            color: rgb(214, 204, 204);
+            text-align: center;
+        }
