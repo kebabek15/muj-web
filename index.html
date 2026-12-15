@@ -10,16 +10,23 @@
 </head>
 
 <body style="background-color: rgb(34, 33, 33);">
+    <!-- Sémantické elementy jako header, nav, main a footer samy o sobě vzhled nemění, ale dávají kódu jasnou strukturu pro prohlížeče, vyhledávače a čtečky. Díky nim je stránka přehlednější pro další úpravy i snáze přístupná uživatelům s asistenčními technologiemi. -->
+    <header>
         <img src="./obrazky/Logo.jpg.png" alt="Kebab HUB logo" width="100">
         <h1 style="color: aliceblue; background-color: black; width: fit-content;">Kebab <span>HUB</span></h1>
         <h2 style="font-size: larger;">Vítejte na (ne)oficiálním e-shopu obchodu Kebab HUB</h2>
 
+        <nav>
             <ul>
                 <li><a href="#o-nas">O nás</a></li>
                 <li><a href="#menu">Menu</a></li>
                 <li><a href="#kontakt">Kontakt</a></li>
             </ul>
-   
+        </nav>
+    </header>
+
+    <main>
+        <section>
             <h2 id="o-nas">O nás</h2>
             <pre style="color: rgb(214, 204, 204); font-size: larger;">Všechno to začalo v roce 2022 během jedné pozdní noční
         studijní seance, kdy nás přepadl obrovský hlad. Všude v
@@ -32,6 +39,8 @@
 
         Naším cílem není jen nasytit, ale přinést zážitek. Věříme, že dobrý kebab dělá den o něco lepším – ať už ho jíš
         po škole, při gamingu s kamarády, nebo o víkendovém chillu.</pre>
+        </section>
+
         <hr>
 
         <section>
@@ -222,11 +231,16 @@
                 </tr>
             </table>
             <a href="Kureci-spiz.html" target="_blank">Postavit kebab</a>
+        </section>
+    </main>
 
     <hr>
+
+    <footer>
         <h2 id="kontakt">Kontakt</h2>
         <p style="font-size: larger; color: white;">Máte nějaký problém? Kontaktujte nás přes e-mail: <a class="a"
                 href="mailto:Kebab.HUB@e-mail.com">Kebab.HUB@e-mail.com</a></p>
+    </footer>
 </body>
 
 </html>
